@@ -1,0 +1,405 @@
+/* General Resets */
+html {
+    scroll-behavior: smooth;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+	font-family: 'Poppins', sans-serif;
+	background-color: #f4f1ea; /* Light parchment color */
+	color: #2c2c2c;
+}
+
+/* Header Styles */
+.main-header{
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   padding: 20px 5%;
+   background-color: #1a1a1a; /* Dark charcoal/wood vibe */
+   color: #d4af37; /* Classic Gold */
+   border-bottom: 3px solid #d4af37;
+}
+.logo h1{
+	font-family: 'Playfair Display', serif;
+	font-size: 1.8rem;
+	letter-spacing: 2px;
+}
+.logo span{
+	font-size: 0.7rem;
+	display: block;
+	text-align: center;
+	letter-spacing: 4px;
+	color: #fff;
+}
+
+nav ul{
+	display: flex;
+	list-style: none;
+	align-items: center;
+}
+nav ul li {
+    margin-left: 25px;
+}
+nav ul li a{
+	text-decoration: none;
+	color: #fff;
+	font-size: 0.9rem;
+	text-transform: uppercase;
+	transition: 0.3s;
+}
+nav ul li a:hover {
+    color: #d4af37;
+}
+.btn-book{
+	background-color: #d4af37;
+	color: #1a1a1a !important;
+	padding: 10px 20px;
+	font-weight: bold;
+	border-radius: 2px;
+}
+
+/*---HERO SECTION--*/
+.hero{
+	position: relative;
+	height: 80vh; /* Takes up 80% of the screen height */
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	text-align: center;
+	color: #fff;
+	background: url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?q=80&w=2070&auto=format&fit=crop') no-repeat center center/cover;
+}
+.hero-overlay{
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7); /* Darkens the image for readability */
+}
+.hero-content{
+	position: relative; /* Sits above the overlay */
+	max-width: 800px;
+	z-index: 1;
+	padding: 0 20px;
+}
+.sub-title{
+	color: #d4af37;
+    letter-spacing: 3px;
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+}
+.hero-description{
+	font-size: 1.1rem;
+	margin-bottom: 30px;
+    color: #cccccc;
+    line-height: 1.6;
+}
+/* Buttons */
+.btn-primary{
+	display: inline-block;
+	padding: 15px 30px;
+    background-color: #d4af37;
+    color: #1a1a1a;
+    text-decoration: none;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-right: 15px;
+    transition: 0.3s;
+}
+
+.btn-secondary{
+    display: inline-block;
+    padding: 15px 30px;
+    border: 2px solid #fff;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+.btn-primary:hover {
+    background-color: #fff;
+}
+.btn-secondary:hover {
+    background-color: #fff;
+    color: #1a1a1a;
+}
+
+
+/*SERVICE SECTION*/
+
+.services-section{
+	padding: 100px 10%;
+	background-color: #f4f1ea; /* Light parchment */
+	text-align: center;
+}
+.section-title{
+	font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    color: #1a1a1a;
+    margin-bottom: 10px;
+}
+.section-subtitle {
+    font-style: italic;
+    color: #888;
+    margin-bottom: 50px;
+}
+.services-grid{
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+	gap: 40px;
+	text-align: left;
+}
+.service-item {
+    margin-bottom: 20px;
+}
+.service-header{
+	display: flex;
+	align-items: baseline;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    color: #1a1a1a;
+    font-weight: bold;
+}
+.service-dots{
+    flex: 1;
+    border-bottom: 2px dotted #d4af37;
+    margin: 0 10px;
+}
+.service-price {
+    color: #d4af37;
+}
+.service-desc{
+	font-size: 0.9rem;
+    color: #555;
+    margin-top: 5px;
+    line-height: 1.4;
+}
+
+/* Gallery Section */
+.gallery-section{
+	padding: 100px 5%;
+	background-color: #1a1a1a; /* Back to dark charcoal */
+	text-align: center;
+}
+.white-text{
+	color: #fff !important;
+}
+.gold-text {
+    color: #d4af37 !important;
+}
+
+.gallery-grid{
+	display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin-top: 40px;
+}
+.gallery-item{
+	overflow: hidden; /* Keeps the zoom effect inside the box */
+	border: 5px solid #2c2c2c; /* Subtle frame look */
+	height: 400px;
+}
+.gallery-item img{
+	width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures images don't stretch */
+    filter: grayscale(40%); /* Gives it a slightly vintage, moody look */
+    transition: transform 0.5s ease, filter 0.5s ease;
+}
+.gallery-item:hover img{
+	transform: scale(1.1); /* Slight zoom */
+	filter: grayscale(0%); /* Returns color on hover */
+	cursor: pointer;
+}
+
+/* Booking Section */
+.booking-section{
+	padding: 100px 10%;
+	background-color: #f4f1ea; /* Matching the parchment color */
+}
+.booking-container{
+	display: flex;
+	flex-wrap: wrap;
+	gap: 50px;
+	align-items: center;
+}
+..booking-info, .booking-cta{
+	flex: 1;
+	min-width: 300px;
+}
+.info-item{
+	margin-top: 30px;
+}
+.info-item h4 {
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+}
+.cta-card {
+    background-color: #1a1a1a;
+    padding: 50px;
+    text-align: center;
+    color: #fff;
+    border: 2px solid #d4af37;
+}
+.cta-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    color: #d4af37;
+}
+.cta-card p{
+  margin-bottom: 5px;
+}
+.or-text {
+    margin: 15px 0;
+    font-size: 0.8rem;
+    color: #888;
+}
+.btn-secondary-dark{
+	display: inline-block;
+	padding: 15px 30px;
+    border: 2px solid #d4af37;
+    color: #d4af37;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.btn-secondary-dark:hover {
+    background-color: #d4af37;
+    color: #1a1a1a;
+}
+
+/* Footer */
+.main-footer {
+    padding: 40px 0;
+    background-color: #111;
+    color: #555;
+    text-align: center;
+    border-top: 1px solid #2c2c2c;
+  }  
+
+  .footer-content p {
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+}
+.social-links {
+    margin-top: 15px;
+}
+.social-links a {
+    color: #d4af37;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 0.9rem;
+}
+
+/* Mobile Responsive Adjustments */
+@media (max-width: 768px) {
+	.main-header{
+		flex-direction: column; /* Stacks logo above nav */
+		padding: 15px 0;
+	}
+	nav ul {
+        margin-top: 15px;
+        padding: 0;
+    }
+    nav ul li {
+        margin: 0 10px; /* Reduces space between links */
+    }
+    nav ul li a {
+        font-size: 0.8rem;
+    }
+    .btn-book {
+        padding: 8px 15px; /* Smaller button for mobile */
+    }
+
+    /* Hero Adjustments */
+    .hero h2 {
+        font-size: 2.5rem; /* Shrinks the big title */
+    }
+    .hero-buttons{
+    	display: flex;
+    	flex-direction: column;
+    	gap: 15px;
+    }
+    .btn-primary, .btn-secondary{
+    	margin-right: 0;
+    	width: 100%; /* Full width buttons are easier to thumb-tap */
+    }
+
+
+    /* Services Adjustments */
+    .services-grid {
+        grid-template-columns: 1fr; /* Forces 1 column */
+    }
+    .service-header {
+        font-size: 1.1rem;
+    }
+
+    /* Gallery Adjustments */
+    .gallery-grid {
+        grid-template-columns: 1fr; /* One photo at a time */
+    }
+    .gallery-item {
+        height: 300px; /* Slightly shorter for mobile screens */
+    }
+
+    /* Booking Adjustments */
+    .booking-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .cta-card {
+        padding: 30px 20px;
+    }
+}
+
+
+/* Floating WhatsApp Button */
+.whatsapp-float{
+	position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: #25d366; /* WhatsApp Green */
+    color: #fff;
+    padding: 15px 25px;
+    border-radius: 50px; /* Makes it a pill shape */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    z-index: 1000; /* Ensures it stays on top of everything */
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.whatsapp-float i {
+    font-size: 1.5rem;
+    margin-right: 10px;
+}
+.whatsapp-float:hover {
+    transform: scale(1.1); /* Pops out slightly when hovered */
+    background-color: #128c7e; /* Darker green */
+    color: #fff;
+}
+/* Hide text on very small screens to keep it clean */
+@media (max-width: 480px) {
+    .whatsapp-float {
+        padding: 15px;
+        bottom: 20px;
+        right: 20px;
+    }
+    .float-text {
+        display: none;
+    }
+    .whatsapp-float i {
+        margin-right: 0;
+    }
+}
